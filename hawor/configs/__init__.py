@@ -2,7 +2,8 @@ import os
 from typing import Dict
 from yacs.config import CfgNode as CN
 
-CACHE_DIR_HAWOR = "./_DATA"
+# CACHE_DIR_HAWOR = "./_DATA"
+CACHE_DIR_HAWOR = "./"
 
 def to_lower(x: Dict) -> Dict:
     """
