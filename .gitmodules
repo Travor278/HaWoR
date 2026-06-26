@@ -4,3 +4,5 @@
 [submodule "thirdparty/DROID-SLAM/thirdparty/eigen"]
 	path = thirdparty/DROID-SLAM/thirdparty/eigen
 	url = https://gitlab.com/libeigen/eigen.git
+[submodule "thirdparty/lietorch"]
+	url = https://github.com/Travor278/lietorch.git
